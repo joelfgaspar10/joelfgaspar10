@@ -32,6 +32,7 @@ Recent **Computer Engineering** graduate from **IPB (ESTiG)** 🎓 · Open to ne
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
@@ -45,6 +46,12 @@ Recent **Computer Engineering** graduate from **IPB (ESTiG)** 🎓 · Open to ne
 - Integrated AI chatbot (LLM) backed by **FastAPI** for real-time movie and series recommendations.
 - Release calendar, advanced search (**TMDb API**), personal watchlists and push notifications via **Firebase (FCM)**.
 
+#### ⛽ abastecer-mcp – AI Assistant for Portuguese Fuel Prices
+*Personal Project | MCP Server*
+- **MCP (Model Context Protocol)** server built with **Node.js** and **TypeScript** that connects AI assistants such as Claude to official fuel price data from **DGEG**.
+- Lets the assistant query fuel stations and prices in natural language, using real public data instead of guessing.
+- Runs locally; demo and project page available on [joelgaspar.dev](https://www.joelgaspar.dev).
+
 #### 🤖 Local RAG Agent – Private Document Assistant
 *Personal Project | 100% Local AI Pipeline*
 - Full-stack RAG (Retrieval-Augmented Generation) system that runs entirely offline: no data or queries ever leave the local machine.
@@ -54,12 +61,25 @@ Recent **Computer Engineering** graduate from **IPB (ESTiG)** 🎓 · Open to ne
 - **Next.js** frontend with drag-and-drop upload, document sidebar, live service status and source highlighting.
 - Fully containerised with **Docker Compose**.
 
+#### 🥩 Bísaro do Planalto – E-commerce for a Traditional Sausage Brand 🚧 *(In Testing)*
+*Client Project | Full-Stack Web*
+- Custom online store built with **Next.js**, **React**, **TypeScript**, **Tailwind CSS** and **Supabase** (PostgreSQL, Auth).
+- Product catalogue of traditional Bísaro pork products, with cart and checkout via **EuPago** (**MB WAY**, **Multibanco** and card), with payment data never handled by the store.
+- Payment confirmation through webhooks, with order status updates and handling of failed or unpaid orders.
+- Transactional order emails with **Resend**, deployed on **Netlify**.
+- Security with **Row Level Security** and **Zod** validation.
+
 #### 🕯️ Arômea – E-commerce for a Handmade Candle Brand 🚧 *(In Development)*
 *Client Project | Full-Stack Web*
 - Custom online store built with **Next.js**, **TypeScript**, **Tailwind CSS** and **Supabase** (PostgreSQL, Auth, Storage).
 - Product catalogue with sizes, cart and checkout with **MB WAY** and bank transfer, with server-side price calculation.
 - Admin dashboard for products, orders and customer reviews, with sales statistics and reports.
 - Security with **Row Level Security** and **Zod** validation.
+
+#### 🏢 SV Smarter – Web Platform 🚧 *(In Testing)*
+*Client Project | Frontend (team project)*
+- Frontend development of a web platform for SV Smarter, in collaboration with a backend engineer.
+- Integration of the frontend with the existing backend API.
 
 #### 🏛️ Tó Parish Website 🚧 *(In Development)*
 *Personal Project | Web Development*
