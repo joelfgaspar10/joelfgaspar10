@@ -76,10 +76,13 @@ Recent **Computer Engineering** graduate from **IPB (ESTiG)** 🎓 · Open to ne
 - Admin dashboard for products, orders and customer reviews, with sales statistics and reports.
 - Security with **Row Level Security** and **Zod** validation.
 
-#### 🏢 SV Smarter – Web Platform 🚧 *(In Testing)*
-*Client Project | Frontend (team project)*
-- Frontend development of a web platform for SV Smarter, in collaboration with a backend engineer.
-- Integration of the frontend with the existing backend API.
+#### 🏗️ SV Smarter – Construction Management Platform (Web + Mobile) 🚧 *(In Client Testing)*
+*Client Project | Team Project (Frontend)*
+- Cross-platform app (**web, Android, iOS**) built with **Flutter**, **Dart** and **Firebase** (Firestore, Auth, Storage, Cloud Functions) with **Node.js**.
+- Projects, contracts and progress billing with Excel import and PDF generation, plus a client portal.
+- Finance workflow from supplier orders to invoices, validation and daily payment maps, with scheduled reports and per-user permissions.
+- Critical business logic in Cloud Functions with transactions, protected by tested security rules.
+- Automated tests with Firebase emulators and a custom design system.
 
 #### 🏛️ Tó Parish Website 🚧 *(In Development)*
 *Personal Project | Web Development*
